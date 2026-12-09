@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F6F8"/>
+  <ellipse cx="300" cy="500" rx="150" ry="18" fill="#111111" fill-opacity="0.08"/>
+  <defs>
+    <linearGradient id="denimGrad" x1="160" y1="90" x2="440" y2="460" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6488B4"/>
+      <stop offset="55%" stop-color="#4A6FA5"/>
+      <stop offset="100%" stop-color="#35517A"/>
+    </linearGradient>
+  </defs>
+  <!-- Denim Sleeves -->
+  <path d="M180 128 L108 386 L160 402 L206 232 Z" fill="url(#denimGrad)" stroke="#2A4060" stroke-width="2.5"/>
+  <path d="M420 128 L492 386 L440 402 L394 232 Z" fill="url(#denimGrad)" stroke="#2A4060" stroke-width="2.5"/>
+  <!-- Cropped Relaxed Jacket Body -->
+  <path d="M236 102 C265 116 335 116 364 102 L420 128 L404 446 L196 446 L180 128 Z" fill="url(#denimGrad)" stroke="#2A4060" stroke-width="2.5"/>
+  <!-- Denim Collar -->
+  <path d="M236 102 L272 154 L300 132 L262 98 Z" fill="#5B7FA8" stroke="#2A4060" stroke-width="2"/>
+  <path d="M364 102 L328 154 L300 132 L338 98 Z" fill="#5B7FA8" stroke="#2A4060" stroke-width="2"/>
+  <!-- Front Placket & Contrast Stitching -->
+  <rect x="290" y="132" width="20" height="314" fill="#46689A" stroke="#D97706" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <!-- Chest Flap Pockets -->
+  <rect x="216" y="184" width="58" height="68" rx="4" fill="#46689A" stroke="#D97706" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <path d="M216 184 L245 208 L274 184 Z" fill="#5B7FA8" stroke="#2A4060" stroke-width="1.5"/>
+  <rect x="326" y="184" width="58" height="68" rx="4" fill="#46689A" stroke="#D97706" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <path d="M326 184 L355 208 L384 184 Z" fill="#5B7FA8" stroke="#2A4060" stroke-width="1.5"/>
+  <!-- Metal Shank Buttons -->
+  <circle cx="300" cy="166" r="5" fill="#E5E7EB" stroke="#4B5563" stroke-width="1.5"/>
+  <circle cx="300" cy="236" r="5" fill="#E5E7EB" stroke="#4B5563" stroke-width="1.5"/>
+  <circle cx="300" cy="306" r="5" fill="#E5E7EB" stroke="#4B5563" stroke-width="1.5"/>
+  <circle cx="300" cy="376" r="5" fill="#E5E7EB" stroke="#4B5563" stroke-width="1.5"/>
+  <circle cx="245" cy="198" r="4" fill="#E5E7EB" stroke="#4B5563" stroke-width="1.5"/>
+  <circle cx="355" cy="198" r="4" fill="#E5E7EB" stroke="#4B5563" stroke-width="1.5"/>
+  <!-- Waistband -->
+  <rect x="196" y="422" width="208" height="24" fill="#3C5B88" stroke="#2A4060" stroke-width="2"/>
+</svg>

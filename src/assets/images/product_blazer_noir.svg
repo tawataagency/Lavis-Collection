@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F6F8"/>
+  <ellipse cx="300" cy="518" rx="140" ry="18" fill="#111111" fill-opacity="0.08"/>
+  <defs>
+    <linearGradient id="blazerBody" x1="170" y1="90" x2="430" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#27272A"/>
+      <stop offset="55%" stop-color="#18181B"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+    <linearGradient id="lapelShine" x1="230" y1="100" x2="370" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3F3F46"/>
+      <stop offset="100%" stop-color="#18181B"/>
+    </linearGradient>
+  </defs>
+  <!-- Left & Right Sleeves -->
+  <path d="M188 128 L126 392 L176 404 L212 220 Z" fill="url(#blazerBody)" stroke="#27272A" stroke-width="2"/>
+  <path d="M412 128 L474 392 L424 404 L388 220 Z" fill="url(#blazerBody)" stroke="#27272A" stroke-width="2"/>
+  <!-- Main Tailored Torso -->
+  <path d="M236 96 C260 112 340 112 364 96 L414 128 L398 486 C355 496 320 494 302 486 L300 315 L298 486 C280 494 245 496 202 486 L186 128 Z" fill="url(#blazerBody)" stroke="#3F3F46" stroke-width="2"/>
+  <!-- Inner Collar & Shirt V -->
+  <path d="M248 98 L300 284 L352 98 C332 110 268 110 248 98 Z" fill="#FAFAFA" stroke="#D4D4D8" stroke-width="1.5"/>
+  <!-- Tailored Peak Lapels -->
+  <path d="M248 98 L216 168 L244 192 L236 210 L298 298 L272 184 Z" fill="url(#lapelShine)" stroke="#52525B" stroke-width="1.5"/>
+  <path d="M352 98 L384 168 L356 192 L364 210 L302 298 L328 184 Z" fill="url(#lapelShine)" stroke="#52525B" stroke-width="1.5"/>
+  <!-- Double-Breasted Couture Buttons -->
+  <circle cx="272" cy="316" r="8" fill="#111111" stroke="#A1A1AA" stroke-width="2"/>
+  <circle cx="328" cy="316" r="8" fill="#111111" stroke="#A1A1AA" stroke-width="2"/>
+  <circle cx="272" cy="368" r="8" fill="#111111" stroke="#A1A1AA" stroke-width="2"/>
+  <circle cx="328" cy="368" r="8" fill="#111111" stroke="#A1A1AA" stroke-width="2"/>
+  <!-- Pocket Flaps -->
+  <rect x="218" y="346" width="54" height="10" rx="3" fill="#27272A" stroke="#52525B" stroke-width="1.5"/>
+  <rect x="328" y="346" width="54" height="10" rx="3" fill="#27272A" stroke="#52525B" stroke-width="1.5"/>
+</svg>

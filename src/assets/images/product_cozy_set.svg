@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" fill="#F5F6F8"/>
+  <ellipse cx="300" cy="524" rx="150" ry="18" fill="#111111" fill-opacity="0.08"/>
+  <defs>
+    <linearGradient id="cozySage" x1="160" y1="80" x2="440" y2="510" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D6D3CD"/>
+      <stop offset="55%" stop-color="#BDB8B0"/>
+      <stop offset="100%" stop-color="#A8A29E"/>
+    </linearGradient>
+  </defs>
+  <!-- Matching Relaxed Lounge Trousers (Lower Layer) -->
+  <path d="M226 312 L374 312 L392 504 L314 504 L300 374 L286 504 L208 504 Z" fill="#A8A29E" stroke="#78716C" stroke-width="2"/>
+  <line x1="300" y1="312" x2="300" y2="374" stroke="#78716C" stroke-width="2"/>
+  <!-- Oversized Crew Sweatshirt / Hoodie (Upper Layer) -->
+  <path d="M182 126 L122 288 L168 302 L206 198 Z" fill="url(#cozySage)" stroke="#78716C" stroke-width="2"/>
+  <path d="M418 126 L478 288 L432 302 L394 198 Z" fill="url(#cozySage)" stroke="#78716C" stroke-width="2"/>
+  <path d="M238 96 C265 112 335 112 362 96 L418 126 L402 328 L198 328 L182 126 Z" fill="url(#cozySage)" stroke="#78716C" stroke-width="2"/>
+  <!-- Ribbed Collar & Hem -->
+  <path d="M250 96 C270 120 330 120 350 96" stroke="#78716C" stroke-width="6" stroke-linecap="round"/>
+  <rect x="198" y="310" width="204" height="20" rx="4" fill="#9A948D" stroke="#78716C" stroke-width="1.5"/>
+  <!-- Minimalist Chest Embroidered Monogram Detail -->
+  <line x1="336" y1="176" x2="368" y2="176" stroke="#57534E" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
